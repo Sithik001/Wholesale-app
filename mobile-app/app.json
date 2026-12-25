@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "Wholesale Retail Portal",
+"slug": "wholesale-retail-portal",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.califnco.catalog"
+    },
+    "android": {
+      "package": "com.califnco.catalog",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#1E3A8A",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "30c8da10-151a-45da-b9b3-2c1dd610329d"
+      }
+    }
+  }
+}
